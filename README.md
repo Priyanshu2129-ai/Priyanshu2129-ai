@@ -19,6 +19,10 @@
 
 ## 👨‍💻 About Me
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Priyanshu2129-ai/Priy.../main/Code%20Hacking%20GIF%20by%20Pizza%20Ninjas.gif" alt="Code Hacking Animation" width="420" />
+</div>
+
 - 🎓 Final-Year Diploma Student in Computer Science Engineering.
 - 💻 Interested in Web Development and Software Development.
 - 🌱 Currently improving my programming and development skills.
