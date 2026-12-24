@@ -102,7 +102,7 @@ A web-based hospital management application designed to simplify hospital-relate
 
 **Tech:** HTML · CSS · JavaScript · Node.js · Express.js · MongoDB
 
-🌐 [Live Demo](https://citycare-l61z.onrender.com/)  
+🌐 [Live demo](https://citycare-l61z.onrender.com/)  
 💻 [GitHub Repository](https://github.com/Priyanshu2129-ai/CityCare)
 
 ### 📚 Student Resource Hub
@@ -110,8 +110,10 @@ A web-based hospital management application designed to simplify hospital-relate
 A learning resource platform for diploma students, providing study materials, practicals, previous-year questions and AI-assisted quiz generation.
 
 **Tech:** React · Vite · Node.js · Express.js · MongoDB · Cloudinary
+[Live Demo](https://students-resource-hub.vercel.app/)
+[Github Repository](https://github.com/Priyanshu2129-ai/Students-Resource-Hub)
 
-### 🌍 LocaHelp
+## 🌍 LocaHelp
 
 An AI-powered voice-first hyperlocal service platform concept connecting local workers and service providers with people who need their services.
 
