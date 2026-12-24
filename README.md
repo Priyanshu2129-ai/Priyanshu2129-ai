@@ -110,8 +110,9 @@ A web-based hospital management application designed to simplify hospital-relate
 A learning resource platform for diploma students, providing study materials, practicals, previous-year questions and AI-assisted quiz generation.
 
 **Tech:** React · Vite · Node.js · Express.js · MongoDB · Cloudinary
-[Live Demo](https://students-resource-hub.vercel.app/)
-[Github Repository](https://github.com/Priyanshu2129-ai/Students-Resource-Hub)
+
+🌐 [Live Demo](https://students-resource-hub.vercel.app/)
+💻 [Github Repository](https://github.com/Priyanshu2129-ai/Students-Resource-Hub)
 
 ## 🌍 LocaHelp
 
