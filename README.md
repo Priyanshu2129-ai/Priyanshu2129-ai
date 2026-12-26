@@ -124,7 +124,7 @@ A voice-first hyperlocal service platform connecting customers with nearby worke
 
 💻 **GitHub:** https://github.com/Priyanshu2129-ai/LOCAHELP
 
-📄 **Project Documentation:** [file:///D:/Downloads/THE%20GAP%20Skilled%20local%20workers%20are%20hard%20to%20find(1).pdf]
+
 ## 📊 GitHub Statistics
 
 <div align="center">
