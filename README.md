@@ -96,7 +96,7 @@ A collection of programming languages, frameworks, databases, development platfo
 
 ## 🚀 Featured Projects
 
-### 🏥 CityCare — Hospital Management System
+### 1. 🏥 CityCare — Hospital Management System
 
 A web-based hospital management application designed to simplify hospital-related information and administrative activities.
 
@@ -105,7 +105,7 @@ A web-based hospital management application designed to simplify hospital-relate
 🌐 [Live demo](https://citycare-l61z.onrender.com/)  
 💻 [GitHub Repository](https://github.com/Priyanshu2129-ai/CityCare)
 
-### 📚 Student Resource Hub
+### 2. 📚 Student Resource Hub
 
 A learning resource platform for diploma students, providing study materials, practicals, previous-year questions and AI-assisted quiz generation.
 
@@ -114,7 +114,7 @@ A learning resource platform for diploma students, providing study materials, pr
 🌐 [Live Demo](https://students-resource-hub.vercel.app/)
 💻 [Github Repository](https://github.com/Priyanshu2129-ai/Students-Resource-Hub)
 
-### 🌍 LOCAHELP
+### 3. 🌍 LOCAHELP
 
 A voice-first hyperlocal service platform connecting customers with nearby workers, farmers, drivers and essential service providers. Featuring local-language voice discovery, worker registration, live skill mapping and real-time availability to make local services more accessible.
 
