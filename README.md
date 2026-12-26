@@ -114,14 +114,17 @@ A learning resource platform for diploma students, providing study materials, pr
 🌐 [Live Demo](https://students-resource-hub.vercel.app/)
 💻 [Github Repository](https://github.com/Priyanshu2129-ai/Students-Resource-Hub)
 
-## 🌍 LocaHelp
+### 🌍 LOCAHELP
 
-An AI-powered voice-first hyperlocal service platform concept connecting local workers and service providers with people who need their services.
+A voice-first hyperlocal service platform connecting customers with nearby workers, farmers, drivers and essential service providers. Featuring local-language voice discovery, worker registration, live skill mapping and real-time availability to make local services more accessible.
 
-**Contribution:** Frontend Development · Presentation
+**Tech:** React · Vite · JavaScript · CSS3 · Supabase · PostgreSQL · Brevo SMTP · Vercel
 
----
+🔗 **Live Demo:** https://locahelp-app.vercel.app/
 
+💻 **GitHub:** https://github.com/Priyanshu2129-ai/LOCAHELP
+
+📄 **Project Documentation:** [file:///D:/Downloads/THE%20GAP%20Skilled%20local%20workers%20are%20hard%20to%20find(1).pdf]
 ## 📊 GitHub Statistics
 
 <div align="center">
